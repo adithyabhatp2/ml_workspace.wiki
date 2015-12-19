@@ -17,6 +17,13 @@
   Neg 0.9758629 0.8617543
   Pos 0.0241371 0.1382457
 
+### edu_continuous (artificial - edu_binary is attr name in file)
+
+           Neg        Pos
+  0 0.95447386 0.04552614
+  1 0.68571429 0.31428571
+  2 0.45870536 0.54129464
+
 ### education
 
    10th grade                             0.991539528 0.008460472   
