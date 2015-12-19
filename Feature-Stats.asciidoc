@@ -1,12 +1,20 @@
 ### Train Data :  
   Neg: 178122
   Pos: 11607  
-  Percent: 6.51%  
+  Pos Percent: 6.51%  
+
+  Weighted Neg: 309495396.1   
+  Weighted Pos: 20848510.89   
+  Pos Percent: 6.74%  
   
 ### Test Data :   
   Neg: 93576    
   Pos: 6186    
   Percent: 6.61%     
+
+  Weighted Neg: 154708169.1   
+  Weighted Pos: 10284581.2   
+  Pos Percent: 6.65%  
     
     
 ## Feature Correlations with Label   
