@@ -1,12 +1,12 @@
-Train Data :  
+### Train Data :  
 Neg: 178122  
 Pos: 11607  
 Percent: 6.51%  
   
-Test Data :   
-Neg: 93576   
-Pos: 6186   
-Percent: 6.61%   
+### Test Data :   
+Neg: 93576    
+Pos: 6186    
+Percent: 6.61%     
     
     
 ## Feature Correlations with Label   
