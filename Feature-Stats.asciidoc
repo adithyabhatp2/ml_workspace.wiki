@@ -10,7 +10,7 @@
 ### Test Data :   
   Neg: 93576    
   Pos: 6186    
-  Percent: 6.61%     
+  Pos Percent: 6.61%     
 
   Weighted Neg: 154708169.1   
   Weighted Pos: 10284581.2   
